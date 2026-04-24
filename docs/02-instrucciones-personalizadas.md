@@ -24,7 +24,7 @@ El code review de Copilot solo lee los **primeros 4000 caracteres** de cada arch
 
 ## Paso 2.1: Crear las instrucciones repo-wide
 
-Crea `.github/copilot-instructions.md` en la raíz del workspace. Cópialo tal cual o pídele a Copilot que lo genere a partir de este prompt:
+El starter ya incluye la carpeta `.github/` con la estructura de directorios lista (`instructions/`, `prompts/`, `agents/`, `skills/`). Abre `.github/copilot-instructions.md` y reemplaza su contenido. Cópialo tal cual o pídele a Copilot que lo genere a partir de este prompt:
 
 ```
 Genera un .github/copilot-instructions.md para un proyecto Python/FastAPI
