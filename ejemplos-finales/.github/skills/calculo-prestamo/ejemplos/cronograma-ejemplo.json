@@ -1,0 +1,21 @@
+{
+  "descripcion": "Ejemplo de salida esperada para monto=100000 MXN, tasa=18% anual, plazo=12 meses.",
+  "entrada": {
+    "monto": 100000,
+    "tasa_anual": 0.18,
+    "plazo_meses": 12
+  },
+  "resultado": {
+    "cuota_mensual": 9168.00,
+    "costo_total_ajustado": 110015.99,
+    "intereses_totales": 10015.99
+  },
+  "primeras_filas": [
+    { "numero": 1, "cuota": 9168.00, "interes": 1500.00, "capital": 7668.00, "saldo_final": 92332.00 },
+    { "numero": 2, "cuota": 9168.00, "interes": 1384.98, "capital": 7783.02, "saldo_final": 84548.98 },
+    { "numero": 3, "cuota": 9168.00, "interes": 1268.23, "capital": 7899.77, "saldo_final": 76649.21 }
+  ],
+  "ultima_fila": {
+    "numero": 12, "cuota": 9167.99, "interes": 135.49, "capital": 9032.50, "saldo_final": 0.00
+  }
+}
